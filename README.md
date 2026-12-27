@@ -12,9 +12,7 @@
 
 
 <div> 
-Ex-CERN researcher and Physics &amp; Computer Science undergraduate based in <img src="Resources/espana.png" width="13"/> <b>Salamanca, Spain</b>, dedicated to constructing probabilistic models to explain complex phenomena in our universe, particularly <b>Beyond the Standard Model (BSM)</b>. My research has taken me to <img src="Resources/polonia.png" width="13"/> <b>Krakow</b> and <img src="Resources/suiza.png" width="13"/> <b>CERN, Switzerland</b>. My next step is to build the theoretical foundations needed to explore new physics.
-<br/><br/>
-I'm not extremely active on my GitHub, but feel free to look around :)
+Ex-CERN and Physics &amp; Computer Science undergraduate based in <img src="Resources/espana.png" width="13"/> <b>Salamanca, Spain</b>. I'm dedicated to constructing probabilistic models to explain complex phenomena in our universe, particularly <b>Beyond the Standard Model (BSM)</b>. My research has taken me to <img src="Resources/polonia.png" width="13"/> <b>Krakow</b> and <img src="Resources/suiza.png" width="13"/> <b>CERN, Switzerland</b>. I'm not extremely active on my GitHub, but feel free to look around :)
 </div>
 <!--<table>
   <tr>
